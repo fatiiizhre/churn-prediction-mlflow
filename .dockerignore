@@ -1,7 +1,0 @@
-mlflow.db
-mlruns/
-__pycache__/
-.pytest_cache/
-tests/
-reports/
-.venv/
